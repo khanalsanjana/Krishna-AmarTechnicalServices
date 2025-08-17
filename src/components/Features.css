@@ -1,0 +1,128 @@
+.features {
+  padding: 70px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #4a148c; /* purple */
+}
+
+.section-sub {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #f48fb1; /* pink hover */
+  box-shadow: 0 12px 28px rgba(244, 143, 177, 0.25);
+}
+
+.card-img {
+  width: 100%;
+  height: 180px;      /* 🔥 much bigger */
+  object-fit: cover;  /* keeps image proportion */
+  margin-bottom: 18px;
+  border-radius: 10px;
+    background: #fce4ec; /* optional: slightly rounded corners */
+ border: 3px solid #fce4ec; /* optional: nice border ring */
+}
+
+
+
+.card h3 {
+  font-size: 1.2rem;
+  margin: 12px 0;
+  color: #4a148c;
+}
+
+.card p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.more-btn-container {
+  margin-top: 30px;
+}
+
+.more-btn {
+  background: #4a148c;
+  color: white;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.more-btn:hover {
+  background: #ad1457; /* purple-pink */
+}
+
+/* ✅ RESPONSIVE BREAKPOINTS */
+@media (max-width: 1024px) {
+  .card-img {
+    height: 160px;
+  }
+}
+
+@media (max-width: 768px) {
+  .features {
+    padding: 50px 15px;
+  }
+  .card {
+    padding: 20px;
+  }
+  .card h3 {
+    font-size: 1rem;
+  }
+  .card p {
+    font-size: 0.9rem;
+  }
+  .card-img {
+    height: 500px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 1.6rem;
+  }
+  .section-sub {
+    font-size: 0.9rem;
+  }
+  .card {
+    padding: 18px;
+  }
+  .card-img {
+    height: 120px;
+  }
+  .more-btn {
+    padding: 8px 18px;
+    font-size: 0.9rem;
+  }
+}

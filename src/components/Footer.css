@@ -1,0 +1,22 @@
+.footer {
+  background: #6a0dad; /* Purple footer */
+  color: #ffffff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer a {
+  color: #f8bbd0; /* Light pink links */
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.footer a:hover {
+  color: #ffffff; /* White hover */
+}
+
+.footer p {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
